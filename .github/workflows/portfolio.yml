@@ -1,0 +1,89 @@
+name: Portfolio dashboard
+on:
+  schedule:
+    - cron: '17 2 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/portfolio.yml']
+permissions:
+  contents: write
+concurrency: portfolio-dashboard
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Render public GitHub metrics
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: python
+        run: |
+          import datetime as dt, json, os, urllib.request as http
+          from collections import Counter
+          from html import escape
+          from pathlib import Path
+          from xml.etree import ElementTree
+          
+          def fetch(path, body=None):
+              req = http.Request('https://api.github.com/' + path, data=body, headers={'Authorization':'Bearer ' + os.environ['GH_TOKEN'], 'User-Agent':'Jadon0509-dashboard'})
+              with http.urlopen(req, timeout=25) as res:
+                  return json.load(res)
+          
+          query = '''{user(login:"Jadon0509"){followers{totalCount} contributionsCollection {contributionCalendar{weeks{contributionDays{date contributionCount}}}}}}'''
+          user = fetch('graphql', json.dumps({'query':query}).encode())['data']['user']
+          weeks = user['contributionsCollection']['contributionCalendar']['weeks'][-18:]
+          days = [d for w in weeks for d in w['contributionDays']]
+          repos = [r for r in fetch('users/Jadon0509/repos?per_page=100&type=owner') if not r['private'] and not r['fork'] and r['name']!='Jadon0509']
+          langs = Counter()
+          for r in repos:
+              langs.update(fetch('repos/' + r['full_name'] + '/languages'))
+          assert repos and langs and days
+          svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="498" viewBox="0 0 1000 498"><rect width="1000" height="498" rx="22" fill="#0b1322"/><style>text{font-family:DejaVu Sans,Arial,sans-serif}.bar{animation:grow 1.1s ease-out;transform-box:fill-box;transform-origin:left}@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}@media(prefers-reduced-motion:reduce){.bar{animation:none}}</style>']
+          def text(x,y,s,size=18,color='#a9bed5',weight=400):
+              svg.append(f'<text x="{x}" y="{y}" fill="{color}" font-size="{size}" font-weight="{weight}">{escape(str(s))}</text>')
+          def box(x,y,w,h,c):
+              svg.append(f'<rect class="bar" x="{x}" y="{y}" width="{w}" height="{h}" rx="{min(h/2,5)}" fill="{c}"/>')
+          def poly(points,c):
+              svg.append(f'<polygon points="{points}" fill="{c}"/>')
+          aqua='#64f4d4'
+          white='#f0f7ff'
+          text(36,41,'GITHUB   /   PUBLIC ACTIVITY',18,aqua,700)
+          text(730,41,'Updated  ' + dt.date.today().isoformat(),17)
+          for i,(n,label) in enumerate([(len(repos),'Original projects'),(sum(r['stargazers_count'] for r in repos),'Project stars'),(user['followers']['totalCount'],'Followers'),(len(langs),'Languages')]):
+              x=36+i*242
+              text(x,99,n,40,white,700)
+              text(x,127,label)
+          box(36,151,928,1,'#30405a')
+          text(36,193,'Contribution calendar',23,white,700)
+          text(36,222,str(sum(d['contributionCount'] for d in days))+' contributions  /  18 weeks incl. this week',16)
+          peak=max(1,max(d['contributionCount'] for d in days))
+          for i,w in enumerate(weeks):
+              for j,d in enumerate(w['contributionDays']):
+                  n=d['contributionCount']; h=3 if not n else 7+int(48*(n/peak)**.5)
+                  x=153+18*(i-j); y=289+6*(i+j); z=y-h
+                  if n:
+                      poly(f'{x-16},{z} {x},{z+5} {x},{y+5} {x-16},{y}', '#159685')
+                      poly(f'{x+16},{z} {x},{z+5} {x},{y+5} {x+16},{y}', '#146073')
+                  poly(f'{x-16},{z} {x},{z-5} {x+16},{z} {x},{z+5}', ('#a4ffda' if n>=peak/2 else aqua) if n else '#263952')
+          text(36,462,days[0]['date']+'   →   '+days[-1]['date'],16)
+          text(540,193,'Language mix',23,white,700)
+          text(540,222,'Share of code by bytes',16)
+          top=langs.most_common(5)
+          if len(langs)>5: top.append(('Other',sum(langs.values())-sum(n for _,n in top)))
+          for i,(lang,n) in enumerate(top):
+              y=265+39*i; frac=n/sum(langs.values())
+              text(540,y,lang,16,white);box(707,y-12,179,10,'#263952');box(707,y-12,max(2,int(frac*179)),10,[aqua,'#8ab9ff','#ffb780','#bc9bff','#ff89aa','#99adbe'][i]);text(898,y,f'{frac:.1%}',15)
+          svg.append('</svg>')
+          content=''.join(svg)
+          ElementTree.fromstring(content)
+          Path('activity.svg').write_text(content+'\n')
+      - name: Publish only the generated graphic
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- activity.svg
+          git diff --cached --quiet && exit 0
+          git commit -m 'Refresh public activity dashboard'
+          git push origin HEAD:main
