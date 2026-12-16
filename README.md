@@ -68,4 +68,4 @@ I studied cybersecurity fundamentals and vulnerability assessment, which informe
 | [Video downloader](https://github.com/Jadon0509/youtube-video-downloader-python) | A desktop interface built with Tkinter and pytube |
 | [Longest valid parentheses](https://github.com/Jadon0509/longest-valid-parentheses) | A linear-time stack algorithm with nine test cases |
 
-[Browse public work](https://github.com/Jadon0509?tab=repositories)　·　[Connect on LinkedIn](https://www.linkedin.com/in/harshit-singh-jadon)
+[Browse public work](https://github.com/Jadon0509?tab=repositories)　·　[Connect on LinkedIn](https://www.linkedin.com/in/harshit-singh-jadon-3132b3226/)
