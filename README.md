@@ -1,6 +1,6 @@
 ![Harshit Singh Jadon — AI Engineer and ML Engineer](./signal.svg)
 
-[LinkedIn](https://www.linkedin.com/in/harshit-singh-jadon)　·　[AI projects](#ai-projects)　·　[GitHub activity](#github-activity)　·　[Engineering tools](#engineering-tools)　·　[More projects](#more-projects)
+[Portfolio ↗](https://jadon0509.github.io/)　·　[Résumé PDF](https://jadon0509.github.io/Harshit-Singh-Jadon.pdf)　·　[Ask about my work](https://jadon0509.github.io/#ask)　·　[LinkedIn](https://www.linkedin.com/in/harshit-singh-jadon)　·　[AI projects](#ai-projects)　·　[GitHub activity](#github-activity)　·　[Engineering tools](#engineering-tools)　·　[More projects](#more-projects)
 
 I’m **Harshit Singh Jadon**, an **AI Engineer and ML Engineer**. I build retrieval systems that answer questions in Hindi and English, computer vision pipelines that track objects across video frames, and Python APIs that make both usable in applications.
 
@@ -24,6 +24,8 @@ YOLO-World adds text-based detection for categories outside the standard model�
 
 `YOLOv8`　`DeepSORT`　`OpenCV`　`PyTorch`　`FastAPI`
 
+[Try both interactive demos](https://jadon0509.github.io/#work)
+
 ## GitHub activity
 
 ![Public project counts, 18-week contribution calendar and language mix](./activity.svg)
@@ -31,6 +33,10 @@ YOLO-World adds text-based detection for categories outside the standard model�
 [![Dashboard refresh](https://github.com/Jadon0509/Jadon0509/actions/workflows/portfolio.yml/badge.svg)](https://github.com/Jadon0509/Jadon0509/actions/workflows/portfolio.yml)　[![Python tests](https://github.com/Jadon0509/longest-valid-parentheses/actions/workflows/tests.yml/badge.svg)](https://github.com/Jadon0509/longest-valid-parentheses/actions/workflows/tests.yml)
 
 <sub>Updated daily with GitHub Actions. Project and language totals cover original public repositories excluding this profile. The calendar shows GitHub contributions.</sub>
+
+![Animated contribution snake across 40 weeks](https://jadon0509.github.io/snake.svg)
+
+[Recently pushed projects](https://jadon0509.github.io/#events)　·　[![Portfolio checks](https://github.com/Jadon0509/Jadon0509.github.io/actions/workflows/portfolio.yml/badge.svg)](https://github.com/Jadon0509/Jadon0509.github.io/actions)
 
 ## Engineering tools
 
