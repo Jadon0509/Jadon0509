@@ -1,6 +1,6 @@
 ![Harshit Singh Jadon — AI Engineer and ML Engineer](./signal.svg)
 
-[Portfolio ↗](https://jadon0509.github.io/)　·　[Résumé PDF](https://jadon0509.github.io/Harshit-Singh-Jadon.pdf)　·　[Ask about my work](https://jadon0509.github.io/#ask)　·　[LinkedIn](https://www.linkedin.com/in/harshit-singh-jadon-3132b3226/)　·　[AI projects](#ai-projects)　·　[GitHub activity](#github-activity)　·　[Engineering tools](#engineering-tools)　·　[More projects](#more-projects)
+[Portfolio ↗](https://jadon0509.github.io/)　·　[Résumé PDF](https://jadon0509.github.io/Harshit-Singh-Jadon.pdf)　·　[Ask about my work](https://jadon0509.github.io/#ask)　·　[LinkedIn](https://www.linkedin.com/in/jadon-harshit-singh)　·　[AI projects](#ai-projects)　·　[GitHub activity](#github-activity)　·　[Engineering tools](#engineering-tools)　·　[More projects](#more-projects)
 
 I’m **Harshit Singh Jadon**, an **AI Engineer and ML Engineer**. I build retrieval systems that answer questions in Hindi and English, computer vision pipelines that track objects across video frames, and Python APIs that make both usable in applications.
 
