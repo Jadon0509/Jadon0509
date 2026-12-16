@@ -1,4 +1,4 @@
-![Jadon0509 — Computer vision, backend systems and machine learning](./signal.svg)
+![Harshit Singh Jadon — Computer vision, backend systems and machine learning](./signal.svg)
 
 [Selected projects](#selected-projects)　·　[More to explore](#more-to-explore)　·　[Repositories](https://github.com/Jadon0509?tab=repositories)
 
