@@ -1,6 +1,6 @@
-# Jadon0509
+![Jadon0509 — Computer vision, backend systems and machine learning](./signal.svg)
 
-**Computer vision · Backend engineering · Machine learning**
+[Selected projects](#selected-projects)　·　[More to explore](#more-to-explore)　·　[Repositories](https://github.com/Jadon0509?tab=repositories)
 
 I build software that turns events into useful information. A tracked object crosses a line, a cinema seat changes hands, or an attendance record becomes part of a monthly report.
 
@@ -34,4 +34,4 @@ Trace a single check-in through the API, then explore how MongoDB aggregation pi
 | [Video downloader](https://github.com/Jadon0509/youtube-video-downloader-python) | A desktop interface built with Tkinter and pytube |
 | [Longest valid parentheses](https://github.com/Jadon0509/longest-valid-parentheses) | A linear-time stack algorithm with nine test cases |
 
-[Browse repositories](https://github.com/Jadon0509?tab=repositories) · [Recent activity](https://github.com/Jadon0509?tab=overview#js-contribution-activity)
+[Browse repositories](https://github.com/Jadon0509?tab=repositories) · [![Python tests](https://github.com/Jadon0509/longest-valid-parentheses/actions/workflows/tests.yml/badge.svg)](https://github.com/Jadon0509/longest-valid-parentheses/actions/workflows/tests.yml)
