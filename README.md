@@ -34,6 +34,10 @@ I compared Complement Naive Bayes and a linear SVM on 3,080 BANKING77 test queri
 
 On 225 Cranfield queries, the learned reranker improved nDCG@10 from 0.3804 to 0.3952. Mean reciprocal rank dipped slightly. The [evaluation report](https://github.com/Jadon0509/Rank-Bench/blob/main/report.json) shows where the methods differ.
 
+### 05　[Relay Support](https://github.com/Jadon0509/Relay-Support) · [Try the live desk ↗](https://jadon0509.github.io/Relay-Support/)
+
+I built a Python support agent that retrieves policy evidence, remembers an order and queues eligible refunds for review. The browser demo lets you play both roles. The FastAPI version checks reviewer permissions and supports local Qwen inference.
+
 ### Explore model outputs
 
 | Dashboard | What to inspect | Walkthrough |
