@@ -38,6 +38,10 @@ On 225 Cranfield queries, the learned reranker improved nDCG@10 from 0.3804 to 0
 
 I built a Python support agent that retrieves policy evidence, remembers an order and queues eligible refunds for review. The browser demo lets you play both roles. The FastAPI version checks reviewer permissions and supports local Qwen inference.
 
+### 06　[TokriQ](https://github.com/Jadon0509/TokriQ) · [Try the product pitch ↗](https://jadon0509.github.io/TokriQ/)
+
+Plan pizza for eight under ₹1,500 and simulate a stockout after checkout. The customer can approve a lower-priced substitute before dispatch. I built the basket planner, trained demand and ETA models on simulated data and tested order permissions through FastAPI.
+
 ### Explore model outputs
 
 | Dashboard | What to inspect | Walkthrough |
