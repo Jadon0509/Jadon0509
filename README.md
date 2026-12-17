@@ -26,6 +26,24 @@ YOLO-World adds text-based detection for categories outside the standard model�
 
 [Try both interactive demos](https://jadon0509.github.io/#work)
 
+### 03　[Ticket Router](https://github.com/Jadon0509/Ticket-Router-Lab) · NLP
+
+I compared Complement Naive Bayes and a linear SVM on 3,080 BANKING77 test queries. Accuracy rose from 78.31% to 90.32%. A review threshold routed 91.40% of queries automatically and deferred the other 265.
+
+### 04　[Rank Bench](https://github.com/Jadon0509/Rank-Bench) · Search evaluation
+
+On 225 Cranfield queries, the learned reranker improved nDCG@10 from 0.3804 to 0.3952. Mean reciprocal rank dipped slightly. The [evaluation report](https://github.com/Jadon0509/Rank-Bench/blob/main/report.json) shows where the methods differ.
+
+### Explore model outputs
+
+| Dashboard | What to inspect | Walkthrough |
+| --- | --- | --- |
+| [Atlas](https://jadon0509.github.io/Atlas-RAG/) | Compare lexical and Transformer matches across six fictional handbook queries. | [Watch](https://jadon0509.github.io/Atlas-RAG/walkthrough.webm) |
+| [Sentinel](https://jadon0509.github.io/Sentinel-Log-Analytics/) | Inspect 78 detected changes and 48 false alerts on 2,100 synthetic sign-in windows. | [Watch](https://jadon0509.github.io/Sentinel-Log-Analytics/walkthrough.webm) |
+| [Orbit](https://jadon0509.github.io/Orbit-MLOps/) | Compare four candidates, see a simulated feature shift and follow model rollback. | [Watch](https://jadon0509.github.io/Orbit-MLOps/walkthrough.webm) |
+
+The dashboards replay Python results. Each repository includes a Docker build for running custom requests locally.
+
 ## GitHub activity
 
 ![Public project counts, 18-week contribution calendar and language mix](./activity.svg)
