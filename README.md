@@ -60,12 +60,15 @@ I studied cybersecurity fundamentals and vulnerability assessment, which informe
 
 | Project | What to explore |
 | --- | --- |
+| [Atlas RAG](https://github.com/Jadon0509/Atlas-RAG) | Compare access scopes and review citations against a fictional handbook |
+| [Sentinel Log Analytics](https://github.com/Jadon0509/Sentinel-Log-Analytics) | Rank synthetic sign-in activity for review with Isolation Forest |
+| [Orbit MLOps](https://github.com/Jadon0509/Orbit-MLOps) | Compare validation scores, promote a model and roll back a local deployment |
 | [Attendance analytics](https://github.com/Jadon0509/Attendance-API) | Monthly reports and department trends using MongoDB aggregation pipelines |
 | [Yozigo Cinema](https://github.com/Jadon0509/movie-ticket-booking) | Live seat selection, temporary holds and simulated checkout |
 | [University DBMS](https://github.com/Jadon0509/University-DBMS) | Relational design and foreign keys in a Flask application |
 | [Web scraping with Python](https://github.com/Jadon0509/web-scraping-with-python) | How the same extraction task changes across a CLI, desktop GUI and web app |
 | [Iris classification](https://github.com/Jadon0509/MLopsLab) | A compact decision tree experiment with a held-out test set |
 | [Video downloader](https://github.com/Jadon0509/youtube-video-downloader-python) | A desktop interface built with Tkinter and pytube |
-| [Longest valid parentheses](https://github.com/Jadon0509/longest-valid-parentheses) | A linear-time stack algorithm with nine test cases |
+| [Longest valid parentheses](https://github.com/Jadon0509/longest-valid-parentheses) | A linear-time stack algorithm checked against 2,047 short inputs |
 
-[Browse public work](https://github.com/Jadon0509?tab=repositories)　·　[Connect on LinkedIn](https://www.linkedin.com/in/harshit-singh-jadon-3132b3226/)
+[Browse public work](https://github.com/Jadon0509?tab=repositories)　·　[Connect on LinkedIn](https://www.linkedin.com/in/jadon-harshit-singh)
